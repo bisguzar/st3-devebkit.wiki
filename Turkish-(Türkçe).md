@@ -1,3 +1,13 @@
+# İçindekiler
+
+1.---------[Kurulum](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#kurulum)<br>
+1.1.-------[Package Control ile Kurulum](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#package-control-ile-kurulum)<br>
+1.2.-------[Manuel Kurulum](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#manuel-kurulum)<br>
+2.---------[Kullanılabilir Araçlar](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#kullan%C4%B1labilir-ara%C3%A7lar)<br>
+2.1.-------[Otomatik Tamamlama](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#otomatik-tamamlama)<br>
+2.2.-------[Şablonlar](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#%C5%9Eablonlar)<br>
+2.2.1.-----[Sekme Örgüsü](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#sekme-%C3%96rg%C3%BCs%C3%BC)<br>
+
 # Kurulum
 
 ## Package Control ile Kurulum
@@ -16,7 +26,7 @@ Preferences > Browse Packages menü seçeneği ile paketlerin bulunduğu klasör
 
 ## Otomatik Tamamlama
 
-devebkit şuanda deveb'in terimlerini otomatik olarak tamamlayabiliyor. Örneğin *<div dgnl* yazıp TAB'a bastığınızda *dgnl*'i *data-gnl* olarak değiştirecektir.
+devebkit şuanda deveb'in terimlerini otomatik olarak tamamlayabiliyor. Örneğin *<div dgnl* yazıp <kbd>TAB</kbd>'a bastığınızda *dgnl*'i *data-gnl* olarak değiştirecektir.
 
 ## Şablonlar
 
@@ -40,7 +50,7 @@ deveb ile sekme yapısı oluşturmak çok kolay, devebkit ile daha da kolay. Dev
 
 **Kullanımı**
 
-*deveb.sekme* yazdığınız zaman devebkit size tek sekmelik bir sekme örgüsü oluşturacaktır. Tekrar hatırlayalım, ön ek aynı zamanda *dvb* de olabiliyordu. Yani *dvb.sekme* de doğru kullanım olacaktır. Eğer daha fazla sekmeli bir örgü oluşturmak istiyorsak *dvb.sekme[sekme_sayısı]* şeklinde kullanabiliriz. Örnek vermek gerekirse *dvb.sekme10* yazıp <kdb>TAB</kdb>'a bastığımızda devebkit bizim için on sekmeye sahip bir sekme örgüsü oluşturacaktır.
+*deveb.sekme* yazdığınız zaman devebkit size tek sekmelik bir sekme örgüsü oluşturacaktır. Tekrar hatırlayalım, ön ek aynı zamanda *dvb* de olabiliyordu. Yani *dvb.sekme* de doğru kullanım olacaktır. Eğer daha fazla sekmeli bir örgü oluşturmak istiyorsak *dvb.sekme[sekme_sayısı]* şeklinde kullanabiliriz. Örnek vermek gerekirse *dvb.sekme10* yazıp <kbd>TAB</kbd>'a bastığımızda devebkit bizim için on sekmeye sahip bir sekme örgüsü oluşturacaktır.
 
 **Doğru Kullanımlar**
 
