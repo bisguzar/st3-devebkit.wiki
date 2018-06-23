@@ -10,13 +10,17 @@
 2.2.2.-----[Parça Düzeni](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#par%C3%A7a-d%C3%BCzeni)<br>
 2.2.3.-----[Dizem Düzeni](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#dizem-d%C3%BCzeni)<br>
 
-# Kurulum
+# Başlarken
 
-## Package Control ile Kurulum
+devebkit Sublime Text pluginini kullanmak için tek ihtiyacınız olan sisteminizde kurulu bir Sublime Text.
+
+## Kurulum
+
+### Package Control ile Kurulum
 
 Sublime Text'de eklenti paketlerini yönetmek için Package Control adında bir servisten yararlanıyoruz. devebkit'i de Yakında Package Control ile kurabileceksiniz.
 
-## Manuel Kurulum
+### Manuel Kurulum
 
 Preferences > Browse Packages menü seçeneği ile paketlerin bulunduğu klasörü açın.
 
