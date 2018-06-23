@@ -35,11 +35,11 @@ devebkit, deveb'in sahip olduğu bazı özelliklerin şablonunu oluşturmanızda
 
 devebkit'in şablon tamamlamalarını tanıyabilmesi için bir ön ek kullanıyoruz. **deveb** ya da **dvb** her ikisi de geçerli ön ekler. Şablonları oluştururken kullanacağımız parametreleri de . (nokta) ile ayırıyoruz. Her bir şablon için detaylı örneklendirmeler bulabileceksiniz.
 
-| ADI          | SÖZ DİZİMİ              | PARAMETRELER                                                 |
-|--------------|-------------------------|--------------------------------------------------------------|
-| Sekme Örgüsü | deveb.sekme[param1]     | **param1:** Sekme Sayısı (varsayılan=1)                          |
-| Parça Düzeni | deveb.[param1]\(.param2) | **param1\*:** Parça Sayısı <br> **param2:** HTML Elementi (varsayılan=div) |
-| Dizem Düzeni | deveb.[param1]\(.param2) | **param1\*:** Tekrar Limiti <br> **param2:** Tekrar Sayısı                 |
+| ADI          | SÖZ DİZİMİ                | PARAMETRELER                                                               |
+|--------------|---------------------------|----------------------------------------------------------------------------|
+| Sekme Örgüsü | deveb.sekme[param1]       | **param1:** Sekme Sayısı (varsayılan=1)                                    |
+| Parça Düzeni | deveb.[param1]\(.param2)  | **param1\*:** Parça Sayısı <br> **param2:** HTML Elementi (varsayılan=div) |
+| Dizem Düzeni | deveb.[param1]r\(.param2) | **param1\*:** Tekrar Limiti <br> **param2:** Tekrar Sayısı (varsayılan=3)  |
 <h6>
 1. Köşeli parantez [] içindeki parametreler olması gereken, parantez içindeki () parametreler ise opsiyonel olanlardır.<br>
 2. Yıldız içeren parametreler tanımlanması zorunlu olan, diğerleri ise opsiyonel parametrelerdir.
@@ -116,3 +116,25 @@ deveb.5<br>
 deveb.img.5<br>
 deveb.img.5-<br>
 deveb.24-5
+
+### Parça Düzeni
+
+Dizem düzenini de şuanlık sadece div etiketinde destekleyebiliyoruz :(
+
+**Kullanımı**
+
+**deveb.[param1]\(.param2)** söz dizimi ile kullanılabilir. **param1** tanımlanmak zorundayken **param2** opsiyoneldir. Bir örnek üzerinden anlatalım. **deveb.5r.10** yazdığımız zaman bir satırda 5 tane olacak şekilde 10 adet div oluşturur. Eğer param2'yi yani örnekteki **10**u tanımlamazsak 3 adet div oluşturacaktır. Varsayılan değer üçtür. Dikkat edilmesi gereken husus ilk parametre 24'ten büyük olamaz, ikinci parametre için bir kısıtlama yoktur.
+
+**Doğru Kullanımlar**
+
+dvb.5r <br>
+dvb.5r.10 <br>
+deveb.5r <br>
+deveb.5r.10 <br>
+
+**Yanlış Kullanımlar**
+
+dvb.25r <br>
+dvb.10.5r <br>
+deveb.25r <br>
+deveb.10.5r <br>
