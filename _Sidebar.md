@@ -1,0 +1,1 @@
+# [Kurulum](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#kurulum)
