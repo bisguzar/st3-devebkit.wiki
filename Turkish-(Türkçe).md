@@ -44,14 +44,14 @@ deveb ile sekme yapısı oluşturmak çok kolay, devebkit ile daha da kolay. Dev
 
 **Doğru Kullanımlar**
 
-dvb.sekme
-dvb.sekme4
-deveb.sekme
-deveb.sekme4
+dvb.sekme<br>
+dvb.sekme4<br>
+deveb.sekme<br>
+deveb.sekme4<br>
 
 **Yanlış Kullanımlar**
 
-dvb.5sekme
-deveb.5sekme
-dvb.sekme.4
-deveb.sekme.4
+dvb.5sekme<br>
+deveb.5sekme<br>
+dvb.sekme.4<br>
+deveb.sekme.4<br>
