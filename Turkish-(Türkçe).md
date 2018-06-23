@@ -65,3 +65,53 @@ dvb.5sekme<br>
 deveb.5sekme<br>
 dvb.sekme.4<br>
 deveb.sekme.4<br>
+
+
+### Parça Düzeni
+
+Parça düzeni deveb'in en kullanışlı özelliklerinden biri. Şuanda tam olarak tüm özelliklerini destekleyemesek de sizi büyük ölçüde hızlandıracak parça düzeni şablonumuz da mevcut.
+
+**Kullanımı**
+
+deveb.[param1]\(.param2) söz dizimi ile kullanıyoruz. param1, düzenin kaç parçadan oluşacağını ve bu parçaların ne kadar alan kaplayacağını belirtmek için; param2'de düzeni hangi html elemanı için oluşturduğumuzu belirtmek için kullanılır. Detaylandıralım.
+
+**deveb.5-2** şeklinde kullanıp <kbd>TAB</kbd> tuşuna basarsak eğer bizim için toplam 7 birimlik alan oluşturup onu da iki parçaya bölecek ve ilk parça 5 birimlik yer, ikinci parça ise iki birimlik yer kaplayacaktır. Bu alanlar 'div' etiketi ile oluşturulacaktır, çünkü varsayılan olarak div etiketi tanımlı ve biz aksini söylemedik. eğer **deveb.5-2.img** şeklinde kullanır ve param2'yi img olarak tanımlarsak aynı yapıyı img etiketlerini kullanarak oluşturacaktır. Şuanlık tüm etiketler desteklenemiyor, desteklenmesini istediğiniz etiketleri issue sayfasından bildirmekten çekinmeyin!
+
+Dikkat etmeniz gereken iki husus var.
+
+1. Belirtilen parça birimlerinin toplamı 24'den fazla olamaz (deveb'in standartı). Eğer olursa herhangi bir çıktı alamazsınız.
+2. Eğer 5 birimlik alan oluşturup içinde de 5 birimlik alanın tamamını kullanan bir etiket oluşturmak istiyorsanız doğru kullanım **dvb.5-** olacaktır. **dvb.5** yanlış kullanımdır.
+
+**Desteklenen Etiketler:** div, img
+
+**Doğru Kullanımlar**
+
+dvb.5-<br>
+dvb.5-2<br>
+dvb.5-2-3-5-7<br>
+dvb.1-1-1-1-1-1-1-1-1-1-1<br>
+dvb.5-.img<br>
+dvb.5-2.img<br>
+dvb.5-2-3-5-7.img<br>
+dvb.1-1-1-1-1-1-1-1-1-1-1.img<br>
+
+deveb.5-<br>
+deveb.5-2<br>
+deveb.5-2-3-5-7<br>
+deveb.1-1-1-1-1-1-1-1-1-1-1<br>
+deveb.5-.img<br>
+deveb.5-2.img<br>
+deveb.5-2-3-5-7.img<br>
+deveb.1-1-1-1-1-1-1-1-1-1-1.img<br>
+
+**Yanlış Kullanımlar**
+
+dvb.5<br>
+dvb.img.5<br>
+dvb.img.5-<br>
+dvb.24-5<br>
+
+deveb.5<br>
+deveb.img.5<br>
+deveb.img.5-<br>
+deveb.24-5
