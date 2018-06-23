@@ -7,6 +7,7 @@
 2.1.-------[Otomatik Tamamlama](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#otomatik-tamamlama)<br>
 2.2.-------[Şablonlar](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#%C5%9Eablonlar)<br>
 2.2.1.-----[Sekme Örgüsü](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#sekme-%C3%96rg%C3%BCs%C3%BC)<br>
+2.2.2.-----[Parça Düzeni](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#par%C3%A7a-d%C3%BCzeni)<br>
 
 # Kurulum
 
