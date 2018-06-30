@@ -40,7 +40,7 @@ We use a little prefix to define devebkit's snippets. **deveb** or **dvb** are t
 |--------------|---------------------------|----------------------------------------------------------------------------|
 | Tab System   | deveb.sekme[param1]       | **param1:** Tab System   (default=1)                                       |
 | Parça Düzeni | deveb.[param1]\(.param2)  | **param1\*:** Piece Count <br> **param2:** HTML Elementi (default=div)     |
-| Dizem Düzeni | deveb.[param1]r\(.param2) | **param1\*:** Tekrar Limiti <br> **param2:** Tekrar Sayısı (defaultan=3)   |
+| Dizem Düzeni | deveb.[param1]r\(.param2) | **param1\*:** Tekrar Limiti <br> **param2:** Tekrar Sayısı (default=3)     |
 
 <h6>
 1. The parameters which are in square brackets [] are the parameters which has to be used, the parameteres which in normal brackets () are the optional ones.<br>
