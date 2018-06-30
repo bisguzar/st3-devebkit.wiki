@@ -1,13 +1,13 @@
-1.---------[Getting Started](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#ba%C5%9Flarken)<br>
-1.1.-------[Setup](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#kurulum)<br>
-1.2.-------[Setup with Package Control](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#package-control-ile-kurulum)<br>
-1.3.-------[Manuel Setup](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#manuel-kurulum)<br>
-2.---------[Available Tools](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#kullan%C4%B1labilir-ara%C3%A7lar)<br>
+1.---------[Getting Started](https://github.com/bisguzar/st3-devebkit/wiki/English#getting-started)<br>
+1.1.-------[Setup](https://github.com/bisguzar/st3-devebkit/wiki/English#setup)<br>
+1.2.-------[Setup with Package Control](https://github.com/bisguzar/st3-devebkit/wiki/English#setup-with-package-control)<br>
+1.3.-------[Manuel Setup](https://github.com/bisguzar/st3-devebkit/wiki/English#manuel-setup)<br>
+2.---------[Available Tools](https://github.com/bisguzar/st3-devebkit/wiki/English#available-tools)<br>
 2.1.-------[Autocomplete](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#otomatik-tamamlama)<br>
-2.2.-------[Snippets](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#%C5%9Eablonlar)<br>
-2.2.1.-----[Tab System](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#sekme-%C3%96rg%C3%BCs%C3%BC)<br>
-2.2.2.-----[Parça Düzeni](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#par%C3%A7a-d%C3%BCzeni)<br>
-2.2.3.-----[Dizem Düzeni](https://github.com/bisguzar/st3-devebkit/wiki/Turkish-(T%C3%BCrk%C3%A7e)#dizem-d%C3%BCzeni)<br>
+2.2.-------[Snippets](https://github.com/bisguzar/st3-devebkit/wiki/English#snippets)<br>
+2.2.1.-----[Tab System](https://github.com/bisguzar/st3-devebkit/wiki/English#tab-system)<br>
+2.2.2.-----[Parça Düzeni](https://github.com/bisguzar/st3-devebkit/wiki/English#par%C3%A7a-d%C3%BCzeni)<br>
+2.2.3.-----[Dizem Düzeni](https://github.com/bisguzar/st3-devebkit/wiki/English#dizem-d%C3%BCzeni)<br>
 
 # Getting started
 
@@ -41,6 +41,7 @@ We use a little prefix to define devebkit's snippets. **deveb** or **dvb** are t
 | Tab System   | deveb.sekme[param1]       | **param1:** Tab System   (default=1)                                       |
 | Parça Düzeni | deveb.[param1]\(.param2)  | **param1\*:** Piece Count <br> **param2:** HTML Elementi (default=div)     |
 | Dizem Düzeni | deveb.[param1]r\(.param2) | **param1\*:** Tekrar Limiti <br> **param2:** Tekrar Sayısı (defaultan=3)   |
+
 <h6>
 1. The parameters which are in square brackets [] are the parameters which has to be used, the parameteres which in normal brackets () are the optional ones.<br>
 2. The parameteres which includes stars are the ones which has to be defined, the other ones are optional.
